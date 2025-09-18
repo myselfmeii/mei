@@ -1,51 +1,61 @@
-import { lazy } from 'react';
-import qubynade from './assets/qubynade.webp';
-import qubyeyetest from './assets/qubyeyetest.webp';
-import qubythumbsup from './assets/qubythumbsup.gif';
-import qubysong from './assets/qubysong.gif'
-import qubyno from './assets/qubyno.gif';
+import { lazy } from "react";
+import qubynade from "./assets/qubynade.webp";
+import qubyeyetest from "./assets/qubyeyetest.webp";
+import qubythumbsup from "./assets/qubythumbsup.gif";
+import qubysong from "./assets/qubysong.gif";
+import qubyno from "./assets/qubyno.gif";
+import qubywalksad from "./assets/qubywalksad.gif";
+import qubyhit1 from "./assets/qubyhit1.gif";
+import qubycrycorner from "./assets/qubycrycorner.webp";
 
-const Home = lazy(() => import('./Home'));
-const SaveQuby = lazy(() => import('./component/savequby/SaveQuby'));
-const Eyetest = lazy(() => import('./component/eyetest/Eyetest'));
-const NPAT = lazy(() => import('./component/npat/NPAT'));
-const Dotx = lazy(() => import('./component/dotx/Dotx'));
-const SongGame = lazy(() => import('./component/songgame/SongGame'));
-const Resume = lazy(() => import('./component/resume/Resume'));
-const InnerVoice = lazy(() => import('./component/innervoice/InnerVoice'));
-
+const Home = lazy(() => import("./Home"));
+const SaveQuby = lazy(() => import("./component/savequby/SaveQuby"));
+const Eyetest = lazy(() => import("./component/eyetest/Eyetest"));
+const NPAT = lazy(() => import("./component/npat/NPAT"));
+const Dotx = lazy(() => import("./component/dotx/Dotx"));
+const SongGame = lazy(() => import("./component/songgame/SongGame"));
+const Resume = lazy(() => import("./component/resume/Resume"));
+const InnerVoice = lazy(() => import("./component/innervoice/InnerVoice"));
+const Matchstick = lazy(() => import("./component/matchstick/MatchStick"));
 
 const routes = [
   {
-    path: '/',
+    path: "/",
     element: <Home />,
   },
+
   {
-    path: '/home',
+    path: "/home",
     element: <Home />,
   },
+
   {
-    path: '/savequby',
-    element: <SaveQuby />,
-    img: qubynade,
-  },
-  {
-    path: '/eyetest',
+    path: "/eyetest",
     element: <Eyetest />,
     img: qubyeyetest,
   },
   {
-    path: '/songgame',
+    path: "/songgame",
     element: <SongGame />,
     img: qubysong,
   },
-    {
-    path: '/innervoice',
+  {
+    path: "/savequby",
+    element: <SaveQuby />,
+    img: qubywalksad,
+  },
+  {
+    path: "/innervoice",
     element: <InnerVoice />,
     img: qubyno,
   },
   {
-    path: '/getintouch',
+    path: "/matchstick",
+    element: <Matchstick />,
+    img: qubycrycorner,
+  },
+  {
+    path: "/getintouch",
     element: <Resume />,
     // img: qubythumbsup,
   },

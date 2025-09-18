@@ -163,7 +163,7 @@ const failureMessages = useMemo(() => ({
             <li key={idx}>{rule}</li>
           ))}
         </ul>
-        <button className="start-button" onClick={handleStartGame}>
+        <button className="modal-start-button" onClick={handleStartGame}>
           Start Game
         </button>
       </Modal>

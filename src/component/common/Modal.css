@@ -98,7 +98,7 @@
   background-color: #d32f2f;
 }
 
-.start-button {
+.modal-start-button {
   margin-top: 1rem;
   padding: 0.6rem 1.2rem;
   font-size: 1rem;
@@ -110,7 +110,7 @@
   transition: background-color 0.3s ease;
 }
 
-.start-button:hover {
+.modal-start-button:hover {
   background-color: #0056b3;
 }
 
