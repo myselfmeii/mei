@@ -2,26 +2,41 @@
   flex: 1 1 200px;
   max-width: 250px;
   min-width: 150px;
-  height: 120px;
+  height: 180px;
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px;
-  border: 1px solid #dadadaff; 
+  flex-direction: column; 
+  border: 1px solid #dadadaff;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-  color: black;
-  font-weight: 600;
-  font-size: 18px;
-  text-align: center;
   cursor: pointer;
-  transition: transform 0.2s;
+  transition: transform 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+}
+
+.card-image {
+  height: 80%;
+  width: 100%;
   background-size: contain;
-  background-position: right center;
+  background-position: center; 
   background-repeat: no-repeat;
 }
 
+.card-text {
+  height: 20%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+  background-color: #ffffff; 
+}
+
 .home-card:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   border-bottom-width: 3px;   
   border-bottom-color: black; 
 }
