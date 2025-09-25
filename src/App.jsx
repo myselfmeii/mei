@@ -1,6 +1,10 @@
 import React, { Suspense } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import routes from './routesConfig';
+import DeviceGuard from "./component/common/DeviceGuard";
+
+
+
 
 const App = () => {
   return (
@@ -11,7 +15,9 @@ const App = () => {
             <Route 
               key={route.path || index} 
               path={route.path} 
-              element={route.element} 
+              element={<DeviceGuard allowedDevice={route.device}>
+                  {route.element}
+                </DeviceGuard>} 
             />
           ))}
         </Routes>

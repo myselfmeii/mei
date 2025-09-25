@@ -2,19 +2,30 @@ import React, { useMemo, useCallback } from "react";
 import { useNavigate } from "react-router-dom";
 import routes from "./routesConfig";
 import CustomText from "./component/common/CustomText";
+import { useDeviceType } from "./component/common/useDeviceType";
 import "./home.css";
 
 const Home = () => {
   const navigate = useNavigate();
+    const device = useDeviceType();
 
-  const cards = useMemo(
-    // () => routes.filter(route => route.path !== '/' && route.path !== '/home'),
-    () =>
-      routes.filter(
-        (route) => !["/", "/home", "/getintouch"].includes(route.path)
-      ), // to hide the contact dev card
-    []
-  );
+  // const cards = useMemo(
+  //   // () => routes.filter(route => route.path !== '/' && route.path !== '/home'),
+  //   () =>
+  //     routes.filter(
+  //       (route) => !["/", "/home", "/getintouch"].includes(route.path)
+  //     ), // to hide the contact dev card
+  //   []
+  // );
+
+
+  const cards = useMemo(() => {
+    return routes.filter(
+      (route) =>
+        !["/", "/home", "/getintouch"].includes(route.path) &&
+        (route.device === "all" || route.device === device)
+    );
+  }, [device]);
 
   const handleNavigate = useCallback(
     (path) => {
@@ -58,10 +69,27 @@ const Home = () => {
           </div>
         ))}
       </div> */}
-      <div
-        style={{
-          display: "flex",
-          flexWrap: "wrap",
+      {cards.length === 0 ? (
+  <div
+    style={{
+      textAlign: "center",
+      marginTop: "50px",
+      fontSize: "18px",
+      color: "#721c24",
+      background: "#f8d7da",
+      padding: "20px",
+      borderRadius: "12px",
+    }}
+  >
+    🚫 Currently, the games support only on{" "}
+    <b>{device === "mobile" ? "Desktop" : "Mobile"}</b>. <br />
+    Please try on {device === "mobile" ? "your PC or Laptop" : "your phone or tablet"}.
+  </div>
+) : (
+  <div
+    style={{
+      display: "flex",
+      flexWrap: "wrap",
           gap: "16px",
           justifyContent: "space-between",
         }}
@@ -92,6 +120,9 @@ const Home = () => {
           </div>
         ))}
       </div>
+    )}   
+
+      
 
       <button
         onClick={handleContactDeveloper}

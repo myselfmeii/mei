@@ -26,48 +26,59 @@ const routes = [
   {
     path: "/",
     element: <Home />,
+    device: "all",
   },
 
   {
     path: "/home",
     element: <Home />,
+    device: "all",
+
   },
 
   {
     path: "/eyetest",
     element: <Eyetest />,
     img: qubyeyetest,
+    device: "desktop" 
   },
   {
     path: "/stroopeffect",
     element: <StroopEffectGame />,
     img: qubysit,
+    device: "desktop"
   },
   {
     path: "/innervoice",
     element: <InnerVoice />,
     img: qubyno,
+    device: "desktop"
   },
   {
     path: "/savequby",
     element: <SaveQuby />,
     img: qubywalksad,
+    device: "desktop"
   },
 
   {
     path: "/matchstick",
     element: <Matchstick />,
     img: qubycrycorner,
+    device: "desktop"
   },
   {
     path: "/getintouch",
     element: <Resume />,
     // img: qubythumbsup,
+    device: "all",
+
   },
   {
     path: "/songgame",
     element: <SongGame />,
     img: qubysong,
+    device: "desktop"
   },
   // {
   //   path: '/dotsnbox',
