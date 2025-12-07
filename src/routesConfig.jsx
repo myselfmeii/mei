@@ -16,7 +16,7 @@ const NPAT = lazy(() => import("./component/npat/NPAT"));
 const Dotx = lazy(() => import("./component/dotx/Dotx"));
 const SongGame = lazy(() => import("./component/songgame/SongGame"));
 const Resume = lazy(() => import("./component/resume/Resume"));
-const InnerVoice = lazy(() => import("./component/innervoice/InnerVoice"));
+const AlphaGame = lazy(() => import("./component/alphagame/Alphagame"));
 const Matchstick = lazy(() => import("./component/matchstick/MatchStick"));
 const StroopEffectGame = lazy(() =>
   import("./component/stroopeffect/StroopEffectGame")
@@ -49,10 +49,10 @@ const routes = [
     device: "desktop"
   },
   {
-    path: "/innervoice",
-    element: <InnerVoice />,
+    path: "/alphagame",
+    element: <AlphaGame />,
     img: qubyno,
-    device: "desktop"
+    device: "all"
   },
   {
     path: "/savequby",
