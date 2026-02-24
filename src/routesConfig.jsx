@@ -8,6 +8,7 @@ import qubywalksad from "./assets/qubywalksad.gif";
 import qubyhit1 from "./assets/qubyhit1.gif";
 import qubycrycorner from "./assets/qubycrycorner.webp";
 import qubysit from "./assets/qubysit.webp";
+import qubyhugfeel from "./assets/qubyhugfeel.gif";
 
 const Home = lazy(() => import("./Home"));
 const SaveQuby = lazy(() => import("./component/savequby/SaveQuby"));
@@ -18,6 +19,7 @@ const SongGame = lazy(() => import("./component/songgame/SongGame"));
 const Resume = lazy(() => import("./component/resume/Resume"));
 const AlphaGame = lazy(() => import("./component/alphagame/Alphagame"));
 const Matchstick = lazy(() => import("./component/matchstick/MatchStick"));
+const InstagramQuoteApp = lazy(() => import("./component/instaquotesgen/InstagramQuoteApp"));
 const StroopEffectGame = lazy(() =>
   import("./component/stroopeffect/StroopEffectGame")
 );
@@ -79,6 +81,12 @@ const routes = [
     element: <SongGame />,
     img: qubysong,
     device: "desktop"
+  },
+   {
+    path: "/instagramquotes",
+    element: <InstagramQuoteApp />,
+    img: qubyhugfeel,
+    device: "all"
   },
   // {
   //   path: '/dotsnbox',

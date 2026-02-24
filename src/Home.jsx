@@ -44,7 +44,7 @@ const Home = () => {
     style={{ display: "flex", flexDirection: "column", gap: 20, padding: "20px" }}
 
     >
-      <CustomText phrases={["Welcome to ", "Mei Games"]} delay={1000} />
+      <CustomText phrases={["Welcome to ", "Mei Designs"]} delay={1000} />
       {/* <div style={{
         display: 'flex',
         flexWrap: 'wrap',

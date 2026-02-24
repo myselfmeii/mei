@@ -13,7 +13,7 @@ const CHARS = '!<>-_\\/[]{}—=+*^?#________';
  * - fontFamily: font family for text
  */
 const CustomText = ({
-  phrases = ['Welcome to ', 'Mei Games'],
+  phrases = ['Welcome to ', 'Mei Designs'],
   delay = 800,
   fontSize = '28px',
   fontFamily = 'monospace',

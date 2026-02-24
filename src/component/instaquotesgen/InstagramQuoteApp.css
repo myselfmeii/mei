@@ -1,0 +1,140 @@
+/* Root container */
+.iqapp-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #f5f5f5, #e0e0e0);
+}
+
+/* Card */
+.iqapp-card {
+  background: #ffffff;
+  padding: 30px;
+  max-width: 650px;
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Title */
+.iqapp-title {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #111;
+}
+
+/* Dropdown */
+.iqapp-dropdown {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  font-size: 15px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  outline: none;
+  background: #fff;
+  color: #111;
+}
+
+/* Button */
+.iqapp-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #111;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.iqapp-btn:hover {
+  background: #333;
+}
+
+/* Post container */
+.iqapp-post-container {
+  text-align: left;
+  margin-top: 20px;
+}
+
+/* Individual post field */
+.iqapp-post-field {
+  margin-bottom: 20px;
+  background: #fafafa;
+  padding: 14px;
+  border-radius: 12px;
+  position: relative;
+  border: 1px solid #eee;
+}
+
+.iqapp-post-field strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #111;
+}
+
+.iqapp-post-field p {
+  margin-bottom: 6px;
+  color: #222;
+  word-wrap: break-word;
+}
+
+/* Copy button */
+.iqapp-copy-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 5px 12px;
+  font-size: 12px;
+  border: none;
+  background: #111;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.iqapp-copy-btn:hover {
+  background: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .iqapp-card {
+    padding: 20px;
+  }
+  .iqapp-title {
+    font-size: 22px;
+  }
+  .iqapp-btn,
+  .iqapp-dropdown {
+    font-size: 14px;
+  }
+  .iqapp-copy-btn {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .iqapp-card {
+    padding: 15px;
+  }
+  .iqapp-title {
+    font-size: 20px;
+  }
+  .iqapp-btn,
+  .iqapp-dropdown {
+    font-size: 13px;
+  }
+  .iqapp-copy-btn {
+    font-size: 10px;
+    padding: 3px 6px;
+  }
+}
